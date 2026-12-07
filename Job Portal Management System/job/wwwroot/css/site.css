@@ -1,0 +1,278 @@
+
+/* =========================================
+   GENERAL STYLING
+========================================= */
+
+body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #1e293b;
+    background-color: #f8fafc;
+}
+
+/* Brand Icon */
+
+.brand-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero-section {
+    background: linear-gradient(135deg, #0d6efd 0%, #0a4ebd 100%);
+    color: #ffffff;
+    padding: 4rem 1rem;
+    border-radius: 1.25rem;
+    box-shadow: 0 10px 30px rgba(13, 110, 253, 0.15);
+}
+
+.hero-stats-card {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 1rem;
+    padding: 1.25rem 1rem;
+    color: #ffffff;
+    text-align: center;
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.hero-stats-card:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.18);
+}
+
+/* =========================================
+   JOB CARDS
+========================================= */
+
+.job-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    transition: transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.job-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px -6px rgba(15, 23, 42, 0.1);
+    border-color: #cbd5e1;
+}
+
+/* Company Icon */
+
+.job-company-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex: 0 0 48px;
+    border-radius: 12px;
+    background: #eff6ff;
+    color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    font-weight: bold;
+}
+
+/* =========================================
+   JOB TITLE OVERFLOW FIX
+========================================= */
+
+/* Allow flex content to shrink inside job cards */
+
+.job-card .d-flex {
+    min-width: 0;
+}
+
+/* Keep the text section within available space */
+
+.job-card .d-flex > div {
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* Job title must wrap inside the card */
+
+.job-card h5,
+.job-card h4,
+.job-card .job-title {
+    max-width: 100%;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    line-height: 1.4;
+}
+
+/* Company name */
+
+.job-card p {
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+/* =========================================
+   SKILLS BADGES
+========================================= */
+
+.skill-badge {
+    background-color: #f1f5f9;
+    color: #334155;
+    font-weight: 500;
+    font-size: 0.75rem;
+    padding: 0.35rem 0.65rem;
+    border-radius: 6px;
+    display: inline-block;
+    margin: 2px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   STATUS BADGES
+========================================= */
+
+.status-badge-pending {
+    background-color: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fde68a;
+}
+
+.status-badge-under-review {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    border: 1px solid #bae6fd;
+}
+
+.status-badge-shortlisted {
+    background-color: #e0e7ff;
+    color: #3730a3;
+    border: 1px solid #c7d2fe;
+}
+
+.status-badge-rejected {
+    background-color: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+.status-badge-selected {
+    background-color: #dcfce7;
+    color: #166534;
+    border: 1px solid #bbf7d0;
+}
+
+/* =========================================
+   DETAILS PAGE INFO BOX
+========================================= */
+
+.detail-item-box {
+    background: #f8fafc;
+    border-radius: 0.75rem;
+    padding: 1rem;
+    border: 1px solid #e2e8f0;
+}
+
+/* =========================================
+   FORM STYLING
+========================================= */
+
+.card-auth {
+    border-radius: 1.25rem;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* =========================================
+   MODERN TABLE
+========================================= */
+
+.custom-table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.custom-table thead th {
+    background-color: #f1f5f9;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 2px solid #e2e8f0;
+    padding: 0.85rem 1rem;
+}
+
+.custom-table tbody td {
+    padding: 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 2.5rem 1rem;
+    }
+
+    .job-card {
+        height: auto;
+    }
+
+    .job-card h5,
+    .job-card h4,
+    .job-card .job-title {
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+
+    .job-company-icon {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+        flex-basis: 42px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero-section {
+        padding: 2rem 0.75rem;
+    }
+
+    .job-card {
+        border-radius: 0.85rem;
+    }
+
+    .custom-table thead th,
+    .custom-table tbody td {
+        padding: 0.65rem;
+    }
+}
